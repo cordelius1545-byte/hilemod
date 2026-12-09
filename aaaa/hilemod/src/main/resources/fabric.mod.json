@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "hilemod",
+  "version": "${version}",
+  "name": "HileMod",
+  "description": "Basit client tarafli hile modu.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.hile.HileClient"] },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
